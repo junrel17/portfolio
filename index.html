@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JUNREL ENVIDIADO — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot"  id="cursorDot"></div>
+  <!-- Film grain overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-lt">&lt;</span>JnE<span class="logo-sl">/</span><span class="logo-lt">&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link" data-num="01"><i class="fas fa-house-chimney"></i><span>Home</span></a></li>
+        <li><a href="#about"    class="nav-link" data-num="02"><i class="fas fa-user-astronaut"></i><span>About</span></a></li>
+        <li><a href="#skills"   class="nav-link" data-num="03"><i class="fas fa-code"></i><span>Skills</span></a></li>
+        <li><a href="#projects" class="nav-link" data-num="04"><i class="fas fa-layer-group"></i><span>Projects</span></a></li>
+        <li><a href="#contact"  class="nav-link" data-num="05"><i class="fas fa-satellite-dish"></i><span>Contact</span></a></li>
+      </ul>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+
+  <!-- ══ HOME ══ -->
+  <section id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="home-vignette"></div>
+
+    <div class="home-content">
+      <div class="home-left">
+        <div class="eyebrow-row">
+          <span class="eyebrow-bar"></span>
+          <span class="eyebrow-txt">WEB DESIGNER &amp; DEVELOPER</span>
+          <span class="eyebrow-bar"></span>
+        </div>
+        <div class="title-stack">
+          <span class="title-italic">My</span>
+          <h1 class="hero-title" id="glitchTitle" data-text="PORTFOLIO">PORTFOLIO</h1>
+        </div>
+        <div class="name-block">
+          <p class="greeting-txt">Hello Everyone, I Am</p>
+          <h2 class="hero-name">
+            <span class="n-line" style="--d:0ms">ENVIDIADO</span>
+            <span class="n-line accent" style="--d:100ms">JUNREL</span>
+          </h2>
+        </div>
+        <div class="cta-row">
+          <a href="#projects" class="btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact"  class="btn-ghost">Hire Me</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat"><span class="sn" data-target="3">0</span><span class="sl">Years<br>Learning</span></div>
+          <span class="sdiv"></span>
+          <div class="stat"><span class="sn" data-target="2">0</span><span class="sl">Projects<br>Built</span></div>
+          <span class="sdiv"></span>
+          <div class="stat"><span class="sn" data-target="3">0</span><span class="sl">Tech<br>Stacks</span></div>
+        </div>
+      </div>
+      <div class="home-right">
+        <div class="hero-card" id="heroCard">
+          <div class="hc-aura"></div>
+          <div class="hc-body">
+            <img src="ako7.jpg" alt="Junrel Envidiado" class="profile-img" />
+          </div>
+        </div>
+        <div class="float-tag ft1"><i class="fab fa-html5"></i> HTML</div>
+        <div class="float-tag ft2"><i class="fab fa-css3-alt"></i> CSS</div>
+        <div class="float-tag ft3"><i class="fab fa-js-square"></i> JS</div>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <div class="sc-line"></div>
+      <span class="sc-txt">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about">
+    <div class="about-accent-blob"></div>
+    <div class="section-inner">
+      <div class="sec-label-row">
+        <span class="sec-num">02</span>
+        <span class="sec-hr"></span>
+        <span class="sec-tag">WHO I AM</span>
+      </div>
+      <h2 class="sec-title" data-aos="fade-up">ABOUT</h2>
+
+      <div class="about-layout">
+        <div class="about-left" data-aos="fade-right">
+          <div class="mac-win" id="macCard">
+            <div class="mac-top">
+              <div class="mac-dots"><span class="md r"></span><span class="md y"></span><span class="md g"></span></div>
+              <span class="mac-ttl">photo_gallery.app</span>
+            </div>
+            <div class="gallery">
+  <div class="gc c">
+    <div class="gi">
+      <img src="ako6.jpg" alt="photo003" class="g-img" />
+      <i class="fas fa-user-graduate g-icon"></i>
+    </div>
+    <p>photo003.jpg</p>
+  </div>
+
+</div>
+          </div>
+        </div>
+        
+        <div class="about-right" data-aos="fade-left">
+          <div class="bio-card">
+            <span class="big-quote">"</span>
+            <p>I am an <em>Information Technology student</em> passionate about <strong>web development, programming, and technology.</strong> I strive to turn ideas into functional, beautiful experiences on the web.</p>
+          </div>
+          <div class="detail-list">
+            <div class="dl-item"><i class="fas fa-map-pin"></i> EL SALVADOR CITY, MISAMIS ORIENTAL, Philippines</div>
+            <div class="dl-item"><i class="fas fa-graduation-cap"></i> BSIT Student</div>
+            <div class="dl-item"><i class="fas fa-fire-flame-curved"></i> Passionate Developer</div>
+          </div>
+          <div class="school-sec">
+            <h3 class="school-hd"><span class="shline"></span>I SCHOOL AT<span class="shline"></span></h3>
+            <div class="school-badges">
+              <div class="sbadge"><div class="si"><i class="fas fa-school"></i></div><p>SINALOC ELEMENTARY SCHOOL</p></div>
+              <div class="sbadge"><div class="si"><i class="fas fa-school-flag"></i></div><p>SINALOC NATIONAL HIGHSCHOOL</p></div>
+              <div class="sbadge"><div class="si"><i class="fas fa-building-columns"></i></div><p>THE NEW EL SALVADOR COLLEGES</p></div>
+              <div class="sbadge"><div class="si"><i class="fas fa-graduation-cap"></i></div><p>OPOL COMMUNITY COLLEGE</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SKILLS ══ -->
+  <section id="skills">
+    <div class="skills-art"></div>
+    <div class="section-inner">
+      <div class="sec-label-row">
+        <span class="sec-num">03</span>
+        <span class="sec-hr"></span>
+        <span class="sec-tag">WHAT I KNOW</span>
+      </div>
+      <h2 class="sec-title" data-aos="fade-up">SKILLS</h2>
+
+      <div class="skills-layout">
+        <div class="skills-left">
+          <div class="skill-item" data-aos="slide-up" data-delay="0">
+            <div class="ski-head">
+              <div class="ski-icon html-i"><i class="fab fa-html5"></i></div>
+              <div class="ski-meta"><span class="ski-name">HTML</span><span class="ski-sub">Markup &amp; Structure</span></div>
+              <span class="ski-pct">96%</span>
+            </div>
+            <div class="ski-track"><div class="ski-prog" data-pct="95"><div class="sp-fill"></div><div class="sp-glow"></div><div class="sp-dot"></div></div></div>
+          </div>
+          <div class="skill-item" data-aos="slide-up" data-delay="110">
+            <div class="ski-head">
+              <div class="ski-icon js-i"><i class="fab fa-js"></i></div>
+              <div class="ski-meta"><span class="ski-name">JavaScript</span><span class="ski-sub">Interactivity &amp; Logic</span></div>
+              <span class="ski-pct">85%</span>
+            </div>
+            <div class="ski-track"><div class="ski-prog" data-pct="85"><div class="sp-fill"></div><div class="sp-glow"></div><div class="sp-dot"></div></div></div>
+          </div>
+          <div class="skill-item" data-aos="slide-up" data-delay="220">
+            <div class="ski-head">
+              <div class="ski-icon css-i"><i class="fab fa-css3-alt"></i></div>
+              <div class="ski-meta"><span class="ski-name">CSS</span><span class="ski-sub">Styling &amp; Animation</span></div>
+              <span class="ski-pct">90%</span>
+            </div>
+            <div class="ski-track"><div class="ski-prog" data-pct="95"><div class="sp-fill"></div><div class="sp-glow"></div><div class="sp-dot"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skills-right" data-aos="fade-left">
+          <div class="skills-quote-box">
+            <div class="sqb-icon"><i class="fas fa-terminal"></i></div>
+            <p>I enjoy creating simple and functional projects that help me grow as a future IT professional. Always motivated, always learning.</p>
+          </div>
+          <div class="hex-grid">
+            <div class="hex active"><i class="fab fa-html5"></i><span>HTML</span></div>
+            <div class="hex active"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+            <div class="hex active"><i class="fab fa-js"></i><span>JS</span></div>
+            <div class="hex dim"><i class="fab fa-react"></i><span>React</span></div>
+            <div class="hex dim"><i class="fab fa-node-js"></i><span>Node</span></div>
+            <div class="hex dim"><i class="fab fa-git-alt"></i><span>Git</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECTS ══ -->
+  <section id="projects">
+    <div class="proj-art"></div>
+    <div class="section-inner">
+      <div class="sec-label-row">
+        <span class="sec-num">04</span>
+        <span class="sec-hr"></span>
+        <span class="sec-tag">WHAT I BUILT</span>
+      </div>
+      <h2 class="sec-title" data-aos="fade-up">PROJECTS</h2>
+
+      <div class="proj-grid">
+        <!-- ANIMEX project -->
+        <div class="proj-card" data-tilt data-aos="fade-up" data-delay="0">
+          <div class="proj-mock animex-mock">
+            <div class="mock-chrome">
+              <div class="mc-dots"><span></span><span></span><span></span></div>
+              <div class="mc-url">animex-stream.io</div>
+              <i class="fas fa-arrow-rotate-right mc-refresh"></i>
+            </div>
+            <div class="mock-body animex-body">
+              <img src="Screenshot (21).png" alt="Animex Preview" class="proj-img"/>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="ptags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>ANIMEX</h3>
+            <p>A free anime streaming website where users can watch a wide range of anime series and movies in high quality. Offers subbed & dubbed content, regular updates, and a smooth interface across all devices.</p>
+            <div class="proj-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="ghost-lnk"><i class="fab fa-github"></i> Source</a>
+            </div>
+            </div>
+          <span class="proj-num">01</span>
+        </div>
+    
+        <!-- AURELIAN MOTORS project -->
+        <div class="proj-card" data-tilt data-aos="fade-up" data-delay="160">
+          <div class="proj-mock aurelian-mock">
+            <div class="mock-chrome">
+              <div class="mc-dots"><span></span><span></span><span></span></div>
+              <div class="mc-url">aurelianmotors.com</div>
+              <i class="fas fa-arrow-rotate-right mc-refresh"></i>
+            </div>
+            <div class="mock-body aurelian-body">
+              <img src="Screenshot (20).png" alt="Aurelian Motors Preview" class="proj-img"/>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="ptags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>AURELIAN MOTORS</h3>
+            <p>A car dealer website offering quality vehicles at competitive prices. Provides an easy and convenient way for customers to browse and find the right car for their needs.</p>
+            <div class="proj-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="ghost-lnk"><i class="fab fa-github"></i> Source</a>
+            </div>
+          </div>
+          <span class="proj-num">02</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact">
+    <div class="contact-art"></div>
+    <div class="section-inner">
+      <div class="sec-label-row">
+        <span class="sec-num">05</span>
+        <span class="sec-hr"></span>
+        <span class="sec-tag">GET IN TOUCH</span>
+      </div>
+      <h2 class="sec-title" data-aos="fade-up">CONTACT</h2>
+
+      <div class="contact-layout">
+        <div class="contact-info" data-aos="fade-right">
+          <p class="contact-tagline">Feel free to reach out<br>for <em>any questions</em></p>
+          <div class="channels">
+            <div class="ch"><div class="ch-ico"><i class="fas fa-envelope-open-text"></i></div><div class="ch-txt"><span class="ch-l">Email</span><span class="ch-v">envidiadojunrel@gmail.com</span></div></div>
+            <div class="ch"><div class="ch-ico"><i class="fab fa-github"></i></div><div class="ch-txt"><span class="ch-l">GitHub</span><span class="ch-v">junrel17</span></div></div>
+            <div class="ch"><div class="ch-ico"><i class="fab fa-facebook-f"></i></div><div class="ch-txt"><span class="ch-l">Facebook</span><span class="ch-v">Junrel Envidiado</span></div></div>
+          </div>
+        </div>
+
+        <div class="contact-form" data-aos="fade-left">
+          <div class="cf-glow"></div>
+          <div class="cf-field">
+            <label>Name</label>
+            <div class="cfw"><i class="fas fa-user cfi"></i><input type="text" id="cname" placeholder="Your full name"/></div>
+          </div>
+          <div class="cf-field">
+            <label>Gmail</label>
+            <div class="cfw"><i class="fas fa-envelope cfi"></i><input type="email" id="cemail" placeholder="your@email.com"/></div>
+          </div>
+          <div class="cf-field">
+            <label>Message</label>
+            <div class="cfw ta-wrap"><i class="fas fa-comment-dots cfi cfi-ta";></i><textarea id="cmsg" placeholder="Write your message..."></textarea></div>
+          </div>
+          <button class="send-btn" id="sendBtn" onclick="handleSend()">
+            <span>Send Message</span><i class="fas fa-paper-plane"></i>
+            <div class="sbripple"></div>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast"><i class="fas fa-circle-check"></i> Message sent successfully!</div>
+  </section>
+
+  <footer>
+    <div class="foot-inner">
+      <span class="foot-logo">&lt;JnE/&gt;</span>
+      <span class="foot-copy">© 2024 Envidiado Junrel</span>
+      <div class="foot-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
